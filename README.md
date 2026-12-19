@@ -1,6 +1,6 @@
 # OpenCV 双轴云台激光指向系统
 
-[![Offline Tests](https://github.com/aldhlhgs/opencv-laser-pan-tilt/actions/workflows/test.yml/badge.svg)](https://github.com/aldhlhgs/opencv-laser-pan-tilt/actions/workflows/test.yml)
+[![Offline Tests](https://github.com/aldhlhgs/laser-pan-tilt/actions/workflows/test.yml/badge.svg)](https://github.com/aldhlhgs/laser-pan-tilt/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 智能制造专业课程设计开源项目。系统利用单台俯视高清相机识别深色 A4 底纸上的 **圆形、三角形、正方形与五角星**，驱动双轴舵机云台将 650 nm 激光精准指向并锁定在目标形心附近。
@@ -61,8 +61,8 @@
 运行环境要求 **Windows 10/11 + Python 3.12 + PowerShell**（已测试版本：`Python 3.12.10`、`OpenCV 5.1.0.95`、`NumPy 2.5.5`、`pySerial 3.5`）。克隆仓库后即可直接运行离线算法验证：
 
 ```powershell
-git clone https://github.com/aldhlhgs/opencv-laser-pan-tilt.git
-cd opencv-laser-pan-tilt
+git clone https://github.com/aldhlhgs/laser-pan-tilt.git
+cd laser-pan-tilt
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
@@ -106,7 +106,7 @@ python -m venv .venv
 ### 仓库目录与文档索引
 
 ```text
-opencv-laser-pan-tilt/
+laser-pan-tilt/
 ├── main_laser_system.py                  # 上位机主控：线程采帧、12 点 TPS、消隙舵机控制、闭环微调
 ├── vision_shapes.py                      # 视觉算法：黑纸定位、单应变换、形状分类、亮芯提取
 ├── arduino_controller/
